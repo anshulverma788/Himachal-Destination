@@ -1,0 +1,112 @@
+ body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .font-Lobster {
+            font-family: 'Lobster', cursive;
+        }
+
+        /* Custom Scrollbar for Drawers */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #ccc;
+            border-radius: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #0ea5e9;
+        }
+
+        /* Custom Swiper Pagination for Hero */
+        .heroSwiper .swiper-pagination-bullet {
+            width: 24px;
+            height: 4px;
+            border-radius: 0;
+            background-color: rgba(255, 255, 255, 0.4);
+            transition: all 0.4s ease;
+            opacity: 1;
+            margin: 0 4px !important;
+        }
+
+        .heroSwiper .swiper-pagination-bullet-active {
+            width: 48px;
+            background-color: #f97316;
+        }
+
+        /* Custom Dash Pagination for Packages & Deals */
+        .custom-dash-pagination .swiper-pagination-bullet {
+            width: 35px !important;
+            height: 4px !important;
+            border-radius: 0 !important;
+            background-color: #d1d5db !important;
+            opacity: 1 !important;
+            margin: 0 6px !important;
+            transition: none !important;
+        }
+
+        .custom-dash-pagination .swiper-pagination-bullet-active {
+            background-color: #dc2626 !important;
+            width: 35px !important;
+        }
+
+        /* Scroll Reveal Animations */
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-40px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(40px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal-active {
+            opacity: 1;
+            transform: translateY(0);
+            transform: translateX(0);
+        }
+
+        /* Hero Text Animation */
+        @keyframes slideUpFade {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .anim-text {
+            animation: slideUpFade 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        .delay-100 {
+            animation-delay: 0.1s;
+        }
+
+        .delay-200 {
+            animation-delay: 0.3s;
+        }
+
+        .delay-300 {
+            animation-delay: 0.5s;
+        }
